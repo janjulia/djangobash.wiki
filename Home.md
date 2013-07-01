@@ -1,5 +1,5 @@
 Welcome to the djangobash wiki!
-## План
+# План
 
 План получения оценки можно посмотреть [здесь](https://docs.google.com/a/auditory.ru/spreadsheet/ccc?key=0AjSsgWzJ8M5LdHdhZmFSYTNWQTNkcmdMcjZHclhNa3c&usp=sharing)
 ### 1. Придумываем идею (в нашем случае: цитатник для кафедры)
