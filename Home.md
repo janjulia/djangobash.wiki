@@ -1,4 +1,4 @@
-Welcome to the djangobash wiki!
+Welcome to the djangobash wiki! Добро пожаловать! :D
 # План
 
 План получения оценки можно посмотреть [здесь](https://docs.google.com/a/auditory.ru/spreadsheet/ccc?key=0AjSsgWzJ8M5LdHdhZmFSYTNWQTNkcmdMcjZHclhNa3c&usp=sharing)
